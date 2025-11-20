@@ -1,0 +1,24 @@
+Alex male brown dark brown yes no no yes no
+Alfred male blue light orange no no no yes no
+Anita female brown light blonde yes no no no no
+Anne female brown dark brown no no no no no
+Bernard male blue light brown no yes no no
+Bill male blue light blonde yes no no yes no
+Charles male brown light orange yes no no yes no
+Claire female brown light blonde yes yes yes no no
+Destiny female brown dark brown yes no no no no
+Eric male blue light blonde yes yes no no no
+George male brown light brown no yes no no no
+Herman male blue light white yes no no no no
+Jamal male blue dark orange no no yes no no
+Lily female brown light orange no no no no no
+Maria female brown light brown no yes no no no
+Max male blue dark brown no no no yes no
+Mia female brown light brown yes no no no no
+Paula female brown light white yes no yes no no
+Peter male brown dark white yes no no no no
+Rob male blue light brown no no no no no
+Rozem male brown light brown no no no yes no
+Sam male brown light orange yes no yes no no
+Stella female brown light white yes no no no no
+Susan female blue light white yes no no no no
